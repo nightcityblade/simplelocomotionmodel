@@ -40,7 +40,7 @@ by relatively small amounts, for which modulation of the swing leg is
 treated as having low cost. For increasing speeds and step frequencies,
 the model’s swing leg cost increases sharply (Kuo 2001).
 
-The optimization is performed withj the [Julia
+The optimization is performed with the [Julia
 language](https://julialang.org), a fully open-source language. It uses
 open-source packages for optimization ([JuMP](https://jump.dev/) and for
 model dynamics [DynLoco](https://github.com/kuo-lab/DynLoco)). The
